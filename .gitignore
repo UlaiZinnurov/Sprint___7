@@ -1,0 +1,26 @@
+# -------------------------------
+# IntelliJ IDEA
+# -------------------------------
+.idea/
+*.iml
+
+# -------------------------------
+# Build directories
+# -------------------------------
+target/
+build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# -------------------------------
+# Maven wrapper
+# -------------------------------
+!.mvn/wrapper/maven-wrapper.jar
+
+# -------------------------------
+# System files (Windows)
+# -------------------------------
+Thumbs.db
+Desktop.ini
